@@ -5,7 +5,7 @@ It is important to note that this mod is meant to work in server side, so player
 
 Current features:
 - **Better beacons**: Beacons now will cover a bigger radius depending on the materials they are built and the item it is activated with. The idea and values were taken from [this reddit post](https://www.reddit.com/r/minecraftsuggestions/comments/i7e1vx/beacons_being_buffed_by_different_materials/), in which you can find more information about how it works.
-- **End crystal spawnproof area**: End crystals will spawnproof their area around in a radius of 32 blocks in the four cardinal directions and 64 blocks above the crystal (by default). This feature is the same as the mod [Mob proof crystals](https://www.curseforge.com/minecraft/mc-mods/mob-proof-crystals).
+- **End crystal spawnproof area**: End crystals will spawnproof their area around in a radius of 32 blocks in the four cardinal directions and 64 blocks above the crystal (by default). This feature is the same as the mod [Mob proof crystals](https://www.curseforge.com/minecraft/mc-mods/mob-proof-crystals). The original idea of this feature was made by [ethnographie](https://www.planetminecraft.com/member/ethnographie/) and you can find the original datapack [here](https://www.planetminecraft.com/data-pack/mob-proof-crystals/).
 - **Renewable sand**: Husks can drop sand when killed by player (affected by looting).
 - **Scaffolding building extension** (WIP): When placing scaffolding in the air, the limit of scaffolding placed can be expanded.
 - **Villager restock**: Villages can restock more (or less) times a day and more (or less) often.
