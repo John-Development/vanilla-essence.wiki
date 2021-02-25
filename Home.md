@@ -27,7 +27,7 @@ If you set it to 16, the area wil be lowered 16 blocks from the crystal. This wi
 - **vill-time-between-restocks**: Sets the number of game ticks that villager will take to succed doing a restock.
 # Commands:
 Every option can be changed via in-game commands. The commands are listed below:
-- /gamerule modifiedBeacons _value_
+- /gamerule betterBeacons _value_
 - /gamerule doEndCrystalsLimitSpawn _value radius lowDistance name_
 - /gamerule doHusksDropSand _value_
 - /gamerule scaffoldingHangLimit _length_
