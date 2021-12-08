@@ -10,7 +10,7 @@ Current features:
 - **Scaffolding building extension** (**Currently not implemented**): When placing scaffolding in the air, the limit of scaffolding placed can be extended.
 - **Villager restock**: Villages can restock more (or less) times a day and more (or less) often.0
 - **Lure atraction**: Any usable item can now be enchanted with Lure. Items equipped that are enchated with Lure (except for the fishing rod) will atract items around the player as with experience orbs. Each Lure enchantment level will increase the speed and the radius of the effect.
-
+- **Redstone powered jukeboxes**: Jukeboxes have the ability to be powered with redstone. Disks can be inserted from above with hoppers and droppers and removed with hoppers and redstone signals.
 # Configuration:
 
 ## Description:
@@ -20,13 +20,21 @@ Current features:
 If you set it to 16, the area wil be lowered 16 blocks from the crystal. This will not expand the affected area, just move it in the Y coord.
 - **crystal-name**: THis option is meant to be used when you want to make only certain crystals to be able to spawnproof. Basically leaving it blank will make every crystal to be spawnproofing. Writing some word (or words) like "spawnproof" (spaces also allowed) will force players to rename crystals with a nametag named "spawnproof" to make them spawnproof their surroundings.
 - **crystal-radius**: The radius of the crystal area.
-- **magnetic-lure-enabled**: ENables/Disables the magnetic lure feature.
+- **magnetic-lure-enabled**: Enables/Disables the magnetic lure feature.
+- **redstoned-jukeboxes-enabled**: Enables/Disables the redstone powered jukeboxes feature.
 - **sand-enabled**: Enables/Disables the sand drop of husks.
 - **scaff-enabled** (**Currently not implemented**): Enables/Disables the scaffolding building limit modification.
 - **scaff-limit** (**Currently not implemented**): Sets the max number of scaffolding blocks that can be placed in the air before they get affected by gravity.
 - **vill-enabled**: Enables/Disables the villager restocking modification.
 - **vill-daily-restocks**: Sets the number of daily restocks each villager can do of each trade.
 - **vill-time-between-restocks**: Sets the number of game ticks that villager will take to succed doing a restock.
+## Default config
+There is now an option to set the default options for new worlds created using the `default` flag in each command.
+
+Eg: 
+- `/gamerule betterBeacons true` will only change the current world value.
+- `/gamerule default betterBeacons true` will set the value for every **NEW** world created. Old worlds will keep their specific config that can be changed with the previous command.
+
 # Commands:
 Every option can be changed via in-game commands. The commands are listed below:
 - /gamerule betterBeacons _value_
@@ -35,3 +43,4 @@ Every option can be changed via in-game commands. The commands are listed below:
 - /gamerule scaffoldingHangLimit _length_ (**Currently not implemented**)
 - /gamerule dailyVillagerRestocks _dailyRestocks timeBetweenRestocks_
 - /gamerule magneticLure _value_
+- /gamerule redstonedJukeboxes _value_
