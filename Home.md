@@ -11,6 +11,7 @@ Current features:
 - **Villager restock**: Villages can restock more (or less) times a day and more (or less) often.0
 - **Lure atraction**: Any usable item can now be enchanted with Lure. Items equipped that are enchated with Lure (except for the fishing rod) will atract items around the player as with experience orbs. Each Lure enchantment level will increase the speed and the radius of the effect.
 - **Redstone powered jukeboxes**: Jukeboxes have the ability to be powered with redstone. Disks can be inserted from above with hoppers and droppers and removed with hoppers and redstone signals.
+- **Copper oxidation**: Copper can be instantly oxidized one step by throwing a splash bottle of watter. This only works for copper blocks (none of the cut variants included).
 # Configuration:
 
 ## Description:
@@ -21,6 +22,7 @@ If you set it to 16, the area wil be lowered 16 blocks from the crystal. This wi
 - **crystal-name**: THis option is meant to be used when you want to make only certain crystals to be able to spawnproof. Basically leaving it blank will make every crystal to be spawnproofing. Writing some word (or words) like "spawnproof" (spaces also allowed) will force players to rename crystals with a nametag named "spawnproof" to make them spawnproof their surroundings.
 - **crystal-radius**: The radius of the crystal area.
 - **magnetic-lure-enabled**: Enables/Disables the magnetic lure feature.
+- **oxidation-enabled**: Enables/Disables the splash copper oxidation.
 - **redstoned-jukeboxes-enabled**: Enables/Disables the redstone powered jukeboxes feature.
 - **sand-enabled**: Enables/Disables the sand drop of husks.
 - **scaff-enabled** (**Currently not implemented**): Enables/Disables the scaffolding building limit modification.
@@ -44,3 +46,4 @@ Every option can be changed via in-game commands. The commands are listed below:
 - /gamerule dailyVillagerRestocks _dailyRestocks timeBetweenRestocks_
 - /gamerule magneticLure _value_
 - /gamerule redstonedJukeboxes _value_
+- /gamerule splashOxidize _value_
