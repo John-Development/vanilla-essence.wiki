@@ -12,6 +12,9 @@ Current features:
 - **Lure atraction**: Any usable item can now be enchanted with Lure. Items equipped that are enchated with Lure (except for the fishing rod) will atract items around the player as with experience orbs. Each Lure enchantment level will increase the speed and the radius of the effect.
 - **Redstone powered jukeboxes**: Jukeboxes have the ability to be powered with redstone. Disks can be inserted from above with hoppers and droppers and removed with hoppers and redstone signals.
 - **Copper oxidation**: Copper can be instantly oxidized one step by throwing a splash bottle of watter. This only works for copper blocks (none of the cut variants included).
+- **One level renaming**: The cost to rename anything with an anvil will always be 1xp level.
+- **Invinite enchanting**: The maximun xp level cost for any anvil operation wil be 39, meaning that any normally _too expensive_ operation is not that expensive anymore.
+
 # Configuration:
 
 ## Description:
@@ -19,7 +22,7 @@ Current features:
 - **crystal-enabled**: Enables/Disables the end crystal mob proof option. 
 - **crystal-lower-limit-distance**: This option specifies the bottom distance between the affected area and the block where the end crystal is located (one above the obsidian). By default it is set to 1 so that the last layer affected is the one below the end crystal (the obsidian one).
 If you set it to 16, the area wil be lowered 16 blocks from the crystal. This will not expand the affected area, just move it in the Y coord.
-- **crystal-name**: THis option is meant to be used when you want to make only certain crystals to be able to spawnproof. Basically leaving it blank will make every crystal to be spawnproofing. Writing some word (or words) like "spawnproof" (spaces also allowed) will force players to rename crystals with a nametag named "spawnproof" to make them spawnproof their surroundings.
+- **crystal-name**: This option is meant to be used when you want to make only certain crystals to be able to spawnproof. Basically leaving it blank will make every crystal to be spawnproofing. Writing some word (or words) like "spawnproof" (spaces also allowed) will force players to rename crystals with a nametag named "spawnproof" to make them spawnproof their surroundings.
 - **crystal-radius**: The radius of the crystal area.
 - **magnetic-lure-enabled**: Enables/Disables the magnetic lure feature.
 - **oxidation-enabled**: Enables/Disables the splash copper oxidation.
@@ -30,8 +33,11 @@ If you set it to 16, the area wil be lowered 16 blocks from the crystal. This wi
 - **vill-enabled**: Enables/Disables the villager restocking modification.
 - **vill-daily-restocks**: Sets the number of daily restocks each villager can do of each trade.
 - **vill-time-between-restocks**: Sets the number of game ticks that villager will take to succed doing a restock.
+- **one-lvl-renaming-enabled**: Enables/Disables the one lvl renaming modification.
+- **infinite-enchanting-enabled**: Enables/Disables the one infinite enchanting modification.
+
 ## Default config
-There is now an option to set the default options for new worlds created using the `default` flag in each command.
+There is an option to set the default options for new worlds created using the `default` flag in each command.
 
 Eg: 
 - `/gamerule betterBeacons true` will only change the current world value.
@@ -47,3 +53,5 @@ Every option can be changed via in-game commands. The commands are listed below:
 - /gamerule magneticLure _value_
 - /gamerule redstonedJukeboxes _value_
 - /gamerule splashOxidize _value_
+- /gamerule oneLvlRenaming _value_
+- /gamerule infiniteEnchanting _value_
