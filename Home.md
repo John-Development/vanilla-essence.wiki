@@ -9,7 +9,7 @@ Current features:
 - **Renewable sand**: Husks can drop sand when killed by player (affected by looting).
 - **Scaffolding building extension** (**Currently not implemented**): When placing scaffolding in the air, the limit of scaffolding placed can be extended.
 - **Villager restock**: Villages can restock more (or less) times a day and more (or less) often.0
-- **Lure atraction**: Any usable item can now be enchanted with Lure. Items equipped that are enchated with Lure (except for the fishing rod) will atract items around the player as with experience orbs. Each Lure enchantment level will increase the speed and the radius of the effect.
+- **Lure atraction**: Any usable item can now be enchanted with Lure. Items equipped that are enchated with Lure (except for the phishing rod) will atract items around the player as with experience orbs. Each Lure enchantment level will increase the speed and the radius of the effect.
 - **Redstone powered jukeboxes**: Jukeboxes have the ability to be powered with redstone. Disks can be inserted from above with hoppers and droppers and removed with hoppers and redstone signals.
 - **Copper oxidation**: Copper can be instantly oxidized one step by throwing a splash bottle of watter. This only works for copper blocks (none of the cut variants included).
 - **One level renaming**: The cost to rename anything with an anvil will always be 1xp level.
