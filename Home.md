@@ -50,7 +50,8 @@ Every option can be changed via in-game commands. The commands are listed below:
 - /gamerule doHusksDropSand _value_
 - /gamerule scaffoldingHangLimit _length_ (**Currently not implemented**)
 - /gamerule dailyVillagerRestocks _dailyRestocks timeBetweenRestocks_
-- /gamerule magneticLure _value_
+- /gamerule magneticLure _value_ 
+     <br> *this will require a game restart in order to take effect
 - /gamerule redstonedJukeboxes _value_
 - /gamerule splashOxidize _value_
 - /gamerule oneLvlRenaming _value_
